@@ -13,3 +13,11 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - About: larger lede, section dividers, 1.65 line height, 44px install link, and the duplicate logo is hidden on desktop where the sidebar already shows it.
 - Added `scripts/qa/loop-shots.mjs` for the loop's before/after captures.
 - Repo note: the loop runs on the fork `auratitan616/dawghwa`, which was fast-forwarded to `titan717/dawghwa` main first (it was 12 commits behind). That main is already at 0.3.0, so the loop's final release is v0.4.0.
+
+## Run 2 (2026-12-19) - Home, hero, cards, rows and nav chrome
+
+- Cover cards: grid titles clamp at two lines. The old one-line clamp inside a two-line box showed an ellipsis with a stray second line under it ("The Eminence i… / Shadow"). Titles are a touch bolder, the green reason line uses the small label size, and hover and keyboard focus highlight the title.
+- Home: more room between the weekly quest strip and the first shelf; quest tiles get hover, press and focus feedback.
+- Hero: dot buttons have larger hit areas (28px) with hover and focus states, without moving the visible dots.
+- Bottom nav: labels use the 11px floor of the type scale (were 10px) and the active tab is bold; focus rings sit inside each tab.
+- QA script: `SKIP=1` skips onboarding and `WAIT` sets the settle time; run the preview with `DAWGHWA_API_DEV=https://dawghwaapi.vercel.app` for live shelves.
