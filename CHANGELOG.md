@@ -4,6 +4,20 @@ All notable changes to the Dawghwa app are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-20
+
+UI refinement release: seven UI-only polish passes across every screen. No changes to data, reading logic or recommendations.
+
+### Changed
+- Buttons, chips, segmented controls, reader icons, comment emoji, toast actions and landing text links meet a 44px touch target, with a larger halo on touch screens ([#1](https://github.com/auratitan616/dawghwa/pull/1), [#3](https://github.com/auratitan616/dawghwa/pull/3), [#5](https://github.com/auratitan616/dawghwa/pull/5), [#6](https://github.com/auratitan616/dawghwa/pull/6), [#7](https://github.com/auratitan616/dawghwa/pull/7)).
+- Home: card titles clamp to two lines, quest strip hover, larger hero dots, bolder active tab and 11px bottom-nav labels ([#2](https://github.com/auratitan616/dawghwa/pull/2)).
+- Discover and Search: gradient cover placeholders, search field focus glow and taller category tiles ([#3](https://github.com/auratitan616/dawghwa/pull/3)).
+- Title page: stray "0" in the stats row removed, reactions as a 2x2 grid on phones with a clear pressed style, and tab focus rings ([#4](https://github.com/auratitan616/dawghwa/pull/4)).
+- Reader: chapter list titles wrap to two lines with hover, press and focus states; comment box focus ring; pressed top-bar icons use the accent colour ([#5](https://github.com/auratitan616/dawghwa/pull/5)).
+- My Series, History, Profile, Achievements and Sign in: shelf tabs fade at the edge on phones, row and stamp feedback, balanced empty-state and badge text, wrapping toasts ([#6](https://github.com/auratitan616/dawghwa/pull/6)).
+- 404 and About pages tidied, welcome step centred on desktop ([#1](https://github.com/auratitan616/dawghwa/pull/1)); landing links show focus, and headings wrap in balanced lines across screens ([#7](https://github.com/auratitan616/dawghwa/pull/7)).
+- All new motion is disabled under reduced-motion settings.
+
 ## [0.3.0] - 2026-11-23
 
 Baseline release for the current production build: everything merged since 0.2.0 was declared, which was never tagged.
@@ -63,7 +77,8 @@ Not tagged.
 ### Fixed
 - Review rounds 1 to 3: title overflow, exact resume, single failure banner, request retries ([#4](https://github.com/titan717/dawghwa/pull/4), [#5](https://github.com/titan717/dawghwa/pull/5), [#6](https://github.com/titan717/dawghwa/pull/6)).
 
-[Unreleased]: https://github.com/titan717/dawghwa/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/auratitan616/dawghwa/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/auratitan616/dawghwa/releases/tag/v0.4.0
 [0.3.0]: https://github.com/titan717/dawghwa/releases/tag/v0.3.0
 [0.2.0]: https://github.com/titan717/dawghwa/commit/f7f762cd0256bbe7db8cad0ce4e23a1a545cb050
 [0.1.0]: https://github.com/titan717/dawghwa/commit/a0a317da25e9048deecc4063eca5e0f489206b43
