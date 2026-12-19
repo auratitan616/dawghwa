@@ -1199,3 +1199,38 @@
 .rd-wn .rd-next-body time {
   color: var(--accent-ink);
 }
+
+/* ============================================================ UI loop run 5
+   Reader polish: chapter list, comments and top-bar feedback. Tokens only. */
+
+/* Chapter list: long episode titles wrap to two lines instead of a one-line
+   ellipsis, rows react to hover and press, and keyboard focus stays inside. */
+.rd-ch { transition: background var(--dur-fast); }
+.rd-ch-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.3; }
+@media (hover: hover) {
+  .rd-ch:hover { background: var(--surface); }
+  .rd-ch[aria-current="true"]:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+}
+.rd-ch:active { background: var(--surface-2); }
+.rd-ch:focus-visible { outline-offset: -3px; border-radius: var(--radius-sm); }
+
+/* Comments: emoji buttons reach 44px, tabs and actions get hover and focus feedback. */
+.cm-emoji { flex-wrap: wrap; }
+.cm-emoji button { height: 44px; transition: background var(--dur-fast), transform var(--dur-fast) var(--ease-out); }
+.cm-emoji button:active { transform: scale(0.9); }
+.cm-emoji button:focus-visible, .cm-act:focus-visible, .cm-tabs button:focus-visible { outline-offset: -2px; border-radius: 8px; }
+.cm-tabs button { transition: color var(--dur-fast), border-color var(--dur-fast); }
+.cm-tabs button:hover { color: var(--ink-2); }
+.cm-act { transition: background var(--dur-fast), color var(--dur-fast); }
+.cm-act:hover { background: var(--surface-2); color: var(--ink); }
+.cm-empty { line-height: 1.5; text-wrap: balance; }
+.cm-input textarea { transition: border-color var(--dur-fast), box-shadow var(--dur-fast); }
+.cm-input textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+
+/* Top bar: active (pressed) icons read in the action colour. */
+.rd-top .icon-btn[aria-pressed="true"] { color: var(--accent-text); }
+
+@media (prefers-reduced-motion: reduce) {
+  .rd-ch, .cm-emoji button, .cm-tabs button, .cm-act, .cm-input textarea { transition: none; }
+  .cm-emoji button:active { transform: none; }
+}
