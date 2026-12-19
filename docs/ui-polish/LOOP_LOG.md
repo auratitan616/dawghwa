@@ -52,3 +52,9 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - Sign in: profile rows show keyboard focus and press feedback.
 - Toast: action button is now 44px, long messages wrap instead of overflowing, hover/focus states.
 - New transitions are disabled under prefers-reduced-motion. Gates: typecheck, lint, 226 tests and the build pass.
+
+## Run 7 — Landing and cross-screen sweep
+
+- Landing: text links and text buttons (Install app, About, Auto-scroll, footer links) keep their look but get a 44px tap area; their underline now also appears on keyboard focus; section headings wrap in balanced lines and body copy avoids orphans.
+- Cross-screen sweep: page and section headings wrap in balanced lines, muted copy avoids orphans, and focused links get a consistent underline offset.
+- Reduced motion respected. Gates: typecheck, lint, 226 tests and the build pass. This run closes the loop; the v0.4.0 release follows.

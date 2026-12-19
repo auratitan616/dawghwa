@@ -1248,3 +1248,34 @@
     font-size: 34vw;
   }
 }
+
+/* ============================================================ UI loop run 7
+   Landing polish: text links and text buttons keep their look but get a 44px
+   tap area, the underline also shows on keyboard focus, and the hint copy
+   wraps in balanced lines. Tokens only. */
+.ld-textbtn,
+.ld-hero-tr a,
+.ld-foot-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.ld-textbtn:focus-visible,
+.ld-hero-tr a:focus-visible,
+.ld-foot-links a:focus-visible {
+  text-decoration-color: currentColor;
+}
+.ld-hint,
+.ld-body {
+  text-wrap: pretty;
+}
+.ld-h2 {
+  text-wrap: balance;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ld-textbtn,
+  .ld-hero-tr a,
+  .ld-foot-links a {
+    transition: none;
+  }
+}
