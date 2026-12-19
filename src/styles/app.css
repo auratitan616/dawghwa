@@ -4718,3 +4718,49 @@ fieldset legend { padding: 0; margin-bottom: var(--space-2); }
 
 /* Tabs: clear keyboard focus inside the sticky bar. */
 .tp-tabs button:focus-visible { outline-offset: -3px; border-radius: var(--radius-sm); }
+
+/* ============================================================ UI loop run 6
+   Library, History, Profile, Achievements, Badge, SignIn and Toast polish. Tokens only. */
+
+/* Tabs (My Series shelves): hover and inset focus, and a soft edge fade on phones
+   so a clipped last tab reads as "scroll for more" rather than cut off. */
+.tabs button { transition: color var(--dur-fast); }
+@media (hover: hover) { .tabs button:hover { color: var(--ink); } }
+.tabs button:focus-visible { outline-offset: -3px; border-radius: var(--radius-sm); }
+@media (max-width: 719px) {
+  .lib-tabs { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); padding-right: calc(var(--gutter) + 24px); }
+}
+
+/* Library rows: gentle hover and press, and the "continue" button lifts on hover. */
+.lib-row { transition: background var(--dur-fast); }
+@media (hover: hover) { .lib-row:hover { background: var(--surface); } }
+.lib-go { transition: border-color var(--dur-fast), background var(--dur-fast); }
+.lib-go:hover { background: var(--surface-2); }
+.lib-go:focus-visible { outline-offset: 2px; }
+
+/* Empty states: readable measure and balanced lines on every screen. */
+.state p { max-width: 40ch; line-height: 1.5; text-wrap: balance; }
+.state h2 { text-wrap: balance; }
+
+/* Genre passport and badges: focus ring, press feedback and tidy hint text. */
+.passport a { transition: border-color var(--dur-fast), color var(--dur-fast), transform var(--dur-fast) var(--ease-out); }
+.passport a:active { transform: scale(0.97); }
+.passport a:focus-visible { outline-offset: 2px; }
+.badge-hint { text-wrap: balance; max-width: 22ch; margin-inline: auto; }
+.badge-name { text-wrap: balance; }
+
+/* Sign in: profile rows show keyboard focus and press feedback. */
+.signin-reader:focus-visible { outline-offset: 2px; }
+.signin-reader:active { background: var(--surface-3); }
+
+/* Toast: the action button meets the 44px target and long messages wrap cleanly. */
+.toast { min-height: 52px; line-height: 1.35; }
+.toast span { min-width: 0; overflow-wrap: anywhere; }
+.toast button { min-height: 44px; min-width: 44px; flex: none; transition: background var(--dur-fast); }
+.toast button:hover { background: color-mix(in srgb, var(--bg) 14%, transparent); }
+.toast button:focus-visible { outline-color: var(--lime); outline-offset: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tabs button, .lib-row, .lib-go, .passport a, .toast button { transition: none; }
+  .passport a:active { transform: none; }
+}
