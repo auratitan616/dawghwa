@@ -4698,3 +4698,23 @@ fieldset legend { padding: 0; margin-bottom: var(--space-2); }
 @media (prefers-reduced-motion: reduce) {
   .search-page .search-input { transition: none; }
 }
+
+/* ============================================================ UI loop run 4
+   Title page. Tokens only. */
+
+/* Reactions: an even 2 x 2 grid under the CTA instead of three buttons and a
+   lone "Share" on its own row; four across on tablets. */
+.tp-hero .react-bar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; gap: 8px; }
+.tp-hero .react-bar .btn { width: 100%; min-height: 44px; justify-content: center; }
+.react-bar .btn[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); }
+@media (min-width: 600px) and (max-width: 899px) {
+  .tp-hero .react-bar { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 560px; margin-inline: auto; }
+}
+
+/* Header text: balanced title wrap and calmer credit line. */
+.tp-hero h1 { text-wrap: balance; }
+.tp-credit { line-height: 1.5; text-wrap: pretty; }
+.tp-stats { font-variant-numeric: tabular-nums; }
+
+/* Tabs: clear keyboard focus inside the sticky bar. */
+.tp-tabs button:focus-visible { outline-offset: -3px; border-radius: var(--radius-sm); }
