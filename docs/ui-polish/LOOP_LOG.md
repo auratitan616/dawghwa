@@ -35,3 +35,10 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - Reactions (Like, Not for me, Favourite, Share): an even 2 x 2 grid of 44px buttons under the main action, instead of three buttons with "Share" alone on a second row; four across on tablets. Pressed reactions show the action colour.
 - Title wraps are balanced, the credit line has more line height, stats use tabular numbers, and tabs show a focus ring inside the sticky bar.
 - Comments live in the reader's top bar, so they are covered in run 5.
+
+## Run 5 — Reader and comments
+
+- Chapter list: long episode titles wrap to two lines instead of being cut off; rows have hover, press and inset focus states.
+- Comments: emoji buttons reach 44px and give press feedback; tabs and actions have hover and focus states; the comment field gets an accent focus ring; the empty-state text is balanced.
+- Top bar: pressed icons (bookmark) use the action colour.
+- All new transitions are turned off under prefers-reduced-motion. Gates: typecheck, lint, 226 tests and the build all pass.
