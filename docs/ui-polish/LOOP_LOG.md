@@ -42,3 +42,13 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - Comments: emoji buttons reach 44px and give press feedback; tabs and actions have hover and focus states; the comment field gets an accent focus ring; the empty-state text is balanced.
 - Top bar: pressed icons (bookmark) use the action colour.
 - All new transitions are turned off under prefers-reduced-motion. Gates: typecheck, lint, 226 tests and the build all pass.
+
+## Run 6 — Library, History, Profile, Achievements, Badge, SignIn, Toast
+
+- My Series shelf tabs: hover and inset focus states; on phones the strip fades at the right edge so the clipped last tab reads as scrollable.
+- Library rows and "continue" buttons: hover, press and focus feedback.
+- Empty states (library, history and others): 40ch measure, 1.5 line height, balanced lines.
+- Genre passport stamps: press feedback and focus ring; badge names and hints wrap in balanced lines.
+- Sign in: profile rows show keyboard focus and press feedback.
+- Toast: action button is now 44px, long messages wrap instead of overflowing, hover/focus states.
+- New transitions are disabled under prefers-reduced-motion. Gates: typecheck, lint, 226 tests and the build pass.
