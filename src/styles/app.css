@@ -4764,3 +4764,10 @@ fieldset legend { padding: 0; margin-bottom: var(--space-2); }
   .tabs button, .lib-row, .lib-go, .passport a, .toast button { transition: none; }
   .passport a:active { transform: none; }
 }
+
+/* ============================================================ UI loop run 7
+   Cross-screen sweep: headings wrap in balanced lines and links in body copy
+   show their underline on keyboard focus as well as hover. Tokens only. */
+.page-head h1, .page-title, .section-head h2 { text-wrap: balance; }
+.muted { text-wrap: pretty; }
+a:focus-visible { text-underline-offset: 3px; }
