@@ -4665,3 +4665,36 @@ fieldset legend { padding: 0; margin-bottom: var(--space-2); }
   .quest-strip li a, .card-link .card-title { transition: none; }
   .quest-strip li a:active { transform: none; }
 }
+
+/* ============================================================ UI loop run 3
+   Discover, Search, filter chips and segmented controls. Tokens only. */
+
+/* Chips and segmented buttons: 34px pills on mouse; on touch screens they grow
+   to 40px and an invisible 2px halo makes the hit area 44px. */
+.chip:focus-visible, .segmented button:focus-visible, .theme-chip:focus-visible { outline-offset: 2px; }
+.segmented button:hover:not([aria-pressed="true"]):not([aria-checked="true"]) { color: var(--ink); }
+@media (pointer: coarse) {
+  .chip, .segmented button { position: relative; min-height: 40px; }
+  .chip::after, .segmented button::after { content: ""; position: absolute; inset: -2px 0; }
+  .chips { row-gap: 8px; }
+}
+
+/* Covers: a soft two-tone wash while art loads instead of a flat slab. */
+.cover { background: linear-gradient(145deg, var(--surface-2) 0%, var(--surface-3) 100%); }
+
+/* Search: calmer field, clearer results heading. */
+.search-page .search-input { transition: border-color var(--dur-fast), box-shadow var(--dur-fast); }
+.search-page .search-input:focus-within { box-shadow: 0 0 0 3px var(--accent-soft); }
+.search-page .section-head h2 { overflow-wrap: anywhere; }
+
+/* Category tiles: two-line labels ("Recently updated") no longer run into the cover stack on phones. */
+@media (max-width: 719px) {
+  .cat-tile { height: 136px; }
+  .cat-stack { width: 64px; height: 64px; right: 20px; }
+}
+.cat-tile:focus-visible { outline-offset: 2px; }
+.cat-tile:active { background: var(--surface-3); }
+
+@media (prefers-reduced-motion: reduce) {
+  .search-page .search-input { transition: none; }
+}

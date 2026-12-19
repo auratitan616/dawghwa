@@ -21,3 +21,10 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - Hero: dot buttons have larger hit areas (28px) with hover and focus states, without moving the visible dots.
 - Bottom nav: labels use the 11px floor of the type scale (were 10px) and the active tab is bold; focus rings sit inside each tab.
 - QA script: `SKIP=1` skips onboarding and `WAIT` sets the settle time; run the preview with `DAWGHWA_API_DEV=https://dawghwaapi.vercel.app` for live shelves.
+
+## Run 3 (2026-12-19) - Discover, Search, chips and segmented controls
+
+- Filter chips and segmented buttons: unchanged 34px pills with a mouse; on touch screens they are 40px with an invisible halo, so each hit area is 44px (measured 40px rendered on a 390px touch viewport). Wrapped chip rows get an 8px row gap, and focus rings sit clear of the pill.
+- Search: the focused field gets a soft action-colour glow, and long "Titles matching" headings wrap instead of overflowing.
+- Browse Categories tiles: two-line labels such as "Recently updated" no longer run into the cover stack on phones (taller tile, smaller stack); tiles show a pressed state and a clear focus ring.
+- Covers show a soft two-tone wash while the art loads instead of a flat grey slab (Search, Discover and every shelf).
