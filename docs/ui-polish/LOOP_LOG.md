@@ -1,0 +1,15 @@
+# UI refinement loop log
+
+Seven hourly UI-only passes (no logic, API, store or route changes), ending with the v0.3.0 release. Each run is verified at 390px and 1440px in dark and light with `scripts/qa/loop-shots.mjs`, and gated by typecheck, lint, unit tests, build and CI.
+
+Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Reader, Library, History, Profile/Awards, About, 404, and shared components (Shell nav, TitleCard, Cover, Row, Hero, States, Toast, Segmented, Badge, SignIn).
+
+## Run 1 (2026-12-19) - shared buttons, Welcome, 404, About
+
+- Buttons and onboarding chips now meet the 44px touch target everywhere (were 42px).
+- Empty and error states: actions sit in one wrapping row (`.state-actions`), balanced headings, softer body line height, and full-page states sit lower on tall screens instead of hugging the top.
+- 404: adds a secondary "Search titles" action next to "Go home".
+- Welcome step: mascot no longer touches the phone edge, fine print is centred and smaller, and on desktop the welcome block is centred in the viewport.
+- About: larger lede, section dividers, 1.65 line height, 44px install link, and the duplicate logo is hidden on desktop where the sidebar already shows it.
+- Added `scripts/qa/loop-shots.mjs` for the loop's before/after captures.
+- Repo note: the loop runs on the fork `auratitan616/dawghwa`, which was fast-forwarded to `titan717/dawghwa` main first (it was 12 commits behind). That main is already at 0.3.0, so the loop's final release is v0.4.0.

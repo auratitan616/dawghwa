@@ -4585,3 +4585,47 @@ fieldset legend { padding: 0; margin-bottom: var(--space-2); }
 .onboard-next { width: 100%; justify-content: center; gap: 8px; }
 .onboard-next:disabled { border-color: transparent; box-shadow: none; background: var(--surface-3); color: var(--ink-3); opacity: 1; cursor: not-allowed; }
 .onboard-count { display: inline-grid; place-items: center; min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent-ink, #10140a); color: var(--accent); font-size: 12px; font-weight: 800; }
+
+/* ============================================================ UI loop run 1
+   Touch targets, onboarding welcome, 404 and About polish. Tokens only. */
+.btn { min-height: 44px; }
+.onboard-chip { min-height: 44px; }
+.btn-ghost:hover { background: var(--surface); color: var(--ink); }
+
+/* Empty and error states: actions sit in one row and wrap on narrow screens. */
+.state-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); margin-top: var(--space-2); }
+.state:not(.state-center) .state-actions { justify-content: flex-start; }
+.state h2 { line-height: 1.2; text-wrap: balance; }
+.state p { line-height: 1.55; text-wrap: pretty; }
+@media (min-height: 700px) {
+  .page > .state-center:only-child { padding-top: clamp(var(--space-8), 12vh, 120px); }
+}
+
+/* Onboarding welcome: breathing room on phones, centred on large screens. */
+.onboard-mascot { padding-inline-start: 4px; }
+.onboard .bubble { line-height: 1.5; }
+.onboard-hello { gap: var(--space-3); margin-top: var(--space-6); }
+.onboard-hello .btn-ghost { align-self: center; }
+.onboard-fine { font-size: var(--text-xs); line-height: 1.55; text-align: center; max-width: 42ch; margin: var(--space-2) auto 0; }
+.onboard-steps i { transition: background var(--dur) var(--ease-out); }
+@media (min-width: 1024px) and (min-height: 720px) {
+  .onboard[data-step="hello"] main { align-self: center; padding-bottom: 12vh; }
+  .onboard[data-step="hello"] .onboard-mascot,
+  .onboard[data-step="hello"] .onboard-hello { margin-inline: auto; }
+  .onboard[data-step="hello"] .onboard-mascot { width: fit-content; }
+}
+
+/* About: readable rhythm, a lede, and no duplicate logo next to the sidebar. */
+.about { padding-top: var(--space-6); padding-bottom: var(--space-12); }
+.about h1 { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 900; line-height: 1.1; margin: var(--space-5) 0 var(--space-3); text-wrap: balance; }
+.about p, .about li { line-height: 1.65; }
+.about-lede { font-size: var(--text-base); color: var(--ink-2); }
+.about-cta { margin-top: var(--space-3); }
+.about-cta a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 650; }
+.about h2 { padding-top: var(--space-6); border-top: 1px solid var(--line); font-family: var(--font-display); }
+.about ul { margin-top: var(--space-3); }
+.prose a:hover { text-decoration-thickness: 2px; }
+@media (min-width: 1024px) {
+  .about-brand { display: none; }
+  .about h1 { margin-top: 0; }
+}

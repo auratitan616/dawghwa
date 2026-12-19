@@ -5,11 +5,13 @@ import { Brand } from "@/components/Brand";
 export default function About() {
   useHead({ title: "About Dawghwa", path: "/about", description: "Dawghwa is a manga, manhwa and manhua discovery and reading app that learns your taste on your device." });
   return (
-    <div className="page page-narrow prose">
-      <Brand />
-      <h1 style={{ marginTop: 16 }}>About Dawghwa</h1>
-      <p>Dawghwa helps you find and read manga, manhwa, manhua and webtoons. Recommendations are learned on your device from what you read, save and hide. No account is needed and no reading data leaves your device.</p>
-      <p>
+    <div className="page page-narrow prose about">
+      <span className="about-brand">
+        <Brand />
+      </span>
+      <h1>About Dawghwa</h1>
+      <p className="about-lede">Dawghwa helps you find and read manga, manhwa, manhua and webtoons. Recommendations are learned on your device from what you read, save and hide. No account is needed and no reading data leaves your device.</p>
+      <p className="about-cta">
         <Link to="/start">Install Dawghwa or share its front page</Link>
       </p>
       <h2>Where content comes from</h2>
