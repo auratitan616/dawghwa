@@ -751,7 +751,7 @@ export default function TitlePage() {
           )}
           <h1 id="tp-h">{title.title}</h1>
           {credit && <p className="tp-credit">{credit}</p>}
-          {(title.rating || title.follows || lastNum) && (
+          {Boolean(title.rating || title.follows || lastNum) && (
             <p className="tp-stats">
               {title.rating ? (
                 <span>

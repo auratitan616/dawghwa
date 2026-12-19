@@ -28,3 +28,10 @@ Screens rotation: Landing, Welcome/onboarding, Home, Discover, Search, Title, Re
 - Search: the focused field gets a soft action-colour glow, and long "Titles matching" headings wrap instead of overflowing.
 - Browse Categories tiles: two-line labels such as "Recently updated" no longer run into the cover stack on phones (taller tile, smaller stack); tiles show a pressed state and a clear focus ring.
 - Covers show a soft two-tone wash while the art loads instead of a flat grey slab (Search, Discover and every shelf).
+
+## Run 4 (2026-12-19) - Title page
+
+- Fixed a stray "0" under the credits: the stats line was guarded with `a || b || c && …`, so a zero chapter number rendered as text. It now renders nothing when there are no stats.
+- Reactions (Like, Not for me, Favourite, Share): an even 2 x 2 grid of 44px buttons under the main action, instead of three buttons with "Share" alone on a second row; four across on tablets. Pressed reactions show the action colour.
+- Title wraps are balanced, the credit line has more line height, stats use tabular numbers, and tabs show a focus ring inside the sticky bar.
+- Comments live in the reader's top bar, so they are covered in run 5.
